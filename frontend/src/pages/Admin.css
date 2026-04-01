@@ -1,0 +1,127 @@
+/**
+ * Admin Page Styles
+ */
+
+.admin-page {
+  min-height: 100vh;
+  padding: var(--spacing-xl) var(--spacing-md);
+  background: linear-gradient(180deg, var(--secondary) 0%, var(--primary) 100%);
+}
+
+.admin-page h1 {
+  text-align: center;
+  margin-bottom: var(--spacing-sm);
+  background: linear-gradient(135deg, var(--accent) 0%, var(--accent-light) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.admin-page .subtitle {
+  text-align: center;
+  color: rgba(228, 228, 231, 0.8);
+  margin-bottom: var(--spacing-lg);
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: var(--spacing-md);
+  margin-bottom: var(--spacing-xl);
+}
+
+.stat-card {
+  padding: var(--spacing-md);
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: linear-gradient(135deg, var(--primary) 0%, rgba(255, 215, 0, 0.05) 100%);
+}
+
+.stat-card h3 {
+  color: var(--accent);
+  font-size: 1rem;
+  margin-bottom: var(--spacing-sm);
+}
+
+.stat-card p {
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.admin-section {
+  margin-bottom: var(--spacing-xl);
+}
+
+.admin-section h2 {
+  margin-bottom: var(--spacing-md);
+  color: var(--accent);
+}
+
+.table-wrap {
+  overflow-x: auto;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.admin-section table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--secondary);
+}
+
+.admin-section th,
+.admin-section td {
+  padding: 0.8rem;
+  border-bottom: 1px solid var(--border);
+  text-align: left;
+}
+
+.admin-section th {
+  background: rgba(255, 215, 0, 0.1);
+  color: var(--accent);
+}
+
+.action-buttons {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.btn-danger {
+  background: var(--danger);
+  color: #fff;
+  border: none;
+  padding: 0.55rem 1rem;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.btn-danger:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.error-message {
+  background: rgba(239, 68, 68, 0.1);
+  border: 1px solid var(--danger);
+  color: #fca5a5;
+  padding: var(--spacing-md);
+  border-radius: 10px;
+  margin-bottom: var(--spacing-lg);
+}
+
+.loading-spinner {
+  text-align: center;
+  padding: var(--spacing-xl);
+  color: var(--accent);
+}
+
+@media (max-width: 768px) {
+  .admin-page {
+    padding: var(--spacing-lg) var(--spacing-sm);
+  }
+
+  .action-buttons {
+    flex-direction: column;
+  }
+}

@@ -1,0 +1,310 @@
+/**
+ * SmartControl Page Styles
+ */
+
+.smart-control {
+  min-height: 100vh;
+  padding: var(--spacing-xl) var(--spacing-md);
+  background: linear-gradient(180deg, var(--primary) 0%, var(--secondary) 100%);
+}
+
+.smart-control > .container > h1 {
+  font-size: 2rem;
+  text-align: center;
+  margin-bottom: var(--spacing-sm);
+  background: linear-gradient(135deg, var(--accent) 0%, var(--accent-light) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.subtitle {
+  text-align: center;
+  color: rgba(228, 228, 231, 0.7);
+  margin-bottom: var(--spacing-xl);
+  font-size: 1.1rem;
+}
+
+.devices-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: var(--spacing-lg);
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.device-card {
+  background: linear-gradient(135deg, var(--secondary) 0%, rgba(255, 215, 0, 0.05) 100%);
+  border: 2px solid var(--border);
+  padding: var(--spacing-lg);
+  border-radius: 15px;
+  transition: all var(--transition-normal);
+}
+
+.device-card:hover {
+  border-color: var(--accent);
+  box-shadow: 0 10px 30px rgba(255, 215, 0, 0.15);
+  transform: translateY(-5px);
+}
+
+.device-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--spacing-lg);
+  padding-bottom: var(--spacing-md);
+  border-bottom: 2px solid var(--border);
+}
+
+.device-header h2 {
+  color: var(--accent);
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.device-status {
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  background: var(--primary);
+  border: 1px solid var(--border);
+}
+
+.device-status.on {
+  background: rgba(16, 185, 129, 0.1);
+  color: var(--success);
+  border-color: var(--success);
+}
+
+.device-status.off {
+  background: rgba(107, 114, 128, 0.1);
+  color: #9ca3af;
+  border-color: #6b7280;
+}
+
+.device-content {
+  margin-bottom: var(--spacing-lg);
+}
+
+.control-panel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-md);
+  padding: var(--spacing-lg);
+  background: var(--primary);
+  border-radius: 10px;
+  border: 1px solid var(--border);
+}
+
+.control-icon {
+  font-size: 3rem;
+}
+
+.control-label {
+  color: var(--accent);
+  font-weight: 600;
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.toggle-button {
+  width: 100%;
+  padding: 1rem;
+  border: none;
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.toggle-button.on {
+  background: linear-gradient(135deg, var(--success) 0%, #059669 100%);
+  color: white;
+}
+
+.toggle-button.off {
+  background: #6b7280;
+  color: white;
+}
+
+.toggle-button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.toggle-button.on:hover {
+  box-shadow: 0 5px 15px rgba(16, 185, 129, 0.3);
+}
+
+/* Brightness Control */
+.brightness-control {
+  width: 100%;
+}
+
+.brightness-control label {
+  display: block;
+  color: var(--accent);
+  font-weight: 600;
+  margin-bottom: var(--spacing-sm);
+}
+
+.brightness-control input {
+  width: 100%;
+  height: 6px;
+  border-radius: 5px;
+  background: var(--secondary);
+  outline: none;
+  appearance: none;
+  -webkit-appearance: none;
+}
+
+.brightness-control input::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--accent);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.brightness-control input::-webkit-slider-thumb:hover {
+  box-shadow: 0 0 10px rgba(255, 215, 0, 0.5);
+}
+
+.brightness-control input::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--accent);
+  cursor: pointer;
+  border: none;
+}
+
+/* Speed Control */
+.speed-control {
+  width: 100%;
+}
+
+.speed-control label {
+  display: block;
+  color: var(--accent);
+  font-weight: 600;
+  margin-bottom: var(--spacing-md);
+}
+
+.speed-buttons {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--spacing-sm);
+  margin-bottom: var(--spacing-md);
+}
+
+.speed-btn {
+  padding: 0.8rem;
+  background: var(--secondary);
+  border: 2px solid var(--border);
+  color: var(--text-light);
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all var(--transition-fast);
+}
+
+.speed-btn:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.speed-btn.active {
+  background: var(--accent);
+  color: var(--text-dark);
+  border-color: var(--accent);
+  box-shadow: 0 0 15px rgba(255, 215, 0, 0.3);
+}
+
+.current-speed {
+  text-align: center;
+  color: var(--accent);
+  margin: 0;
+  font-weight: 600;
+}
+
+.device-info {
+  background: var(--primary);
+  padding: var(--spacing-md);
+  border-radius: 10px;
+  border-left: 4px solid var(--accent);
+  color: rgba(228, 228, 231, 0.8);
+  font-size: 0.9rem;
+}
+
+.device-info p {
+  margin: 0;
+  line-height: 1.6;
+}
+
+.no-devices {
+  text-align: center;
+  padding: var(--spacing-xl);
+  color: var(--accent);
+  background: linear-gradient(135deg, rgba(255, 215, 0, 0.05) 0%, rgba(255, 215, 0, 0) 100%);
+  border: 2px dashed var(--accent);
+  border-radius: 15px;
+  font-size: 1.1rem;
+}
+
+.error-message {
+  background: rgba(239, 68, 68, 0.1);
+  border: 1px solid var(--danger);
+  color: #fca5a5;
+  padding: var(--spacing-md);
+  border-radius: 10px;
+  margin-bottom: var(--spacing-lg);
+  text-align: center;
+}
+
+.upgrade-panel {
+  margin-bottom: var(--spacing-lg);
+  text-align: center;
+  border: 1px solid var(--accent);
+  border-radius: 10px;
+  padding: var(--spacing-md);
+  background: rgba(255, 215, 0, 0.08);
+}
+
+.upgrade-panel p {
+  margin-bottom: var(--spacing-sm);
+  color: var(--accent);
+}
+
+.loading-spinner {
+  text-align: center;
+  padding: var(--spacing-xl);
+  color: var(--accent);
+  font-size: 1.2rem;
+  animation: pulse 1.5s ease-in-out infinite;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .devices-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .speed-buttons {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .device-card {
+    padding: var(--spacing-md);
+  }
+
+  .control-panel {
+    padding: var(--spacing-md);
+  }
+}
