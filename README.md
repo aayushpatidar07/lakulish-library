@@ -2,7 +2,7 @@
 
 > A premium, modern, and fully interactive full-stack web application for a smart library system with AI-powered features, IoT device control, and membership management.
 
-## 🌟 Features
+## 🌟 Features 
 
 ### Core Features
 - ✨ **Modern UI** - Dark + Gold luxurious theme with glassmorphism
